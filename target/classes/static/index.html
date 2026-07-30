@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GB "Bikers" — Pitshop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">
+    <span class="logo-gb">GB</span>
+    <span class="logo-text">"BIKERS"</span>
+    <span class="logo-tag">PITSHOP</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#home" class="nav-link active" data-page="home">HOME</a></li>
+    <li><a href="#products" class="nav-link" data-page="products">PRODUCTS</a></li>
+    <li><a href="#services" class="nav-link" data-page="services">SERVICES</a></li>
+    <li><a href="#about" class="nav-link" data-page="about">ABOUT</a></li>
+    <li><a href="#contact" class="nav-link" data-page="contact">CONTACT</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="cart-btn" id="cartBtn">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="login-btn" id="loginBtn">LOGIN</button>
+    <button class="logout-btn hidden" id="logoutBtn">LOGOUT</button>
+  </div>
+  <button class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="mob-link" data-page="home">HOME</a>
+  <a href="#products" class="mob-link" data-page="products">PRODUCTS</a>
+  <a href="#services" class="mob-link" data-page="services">SERVICES</a>
+  <a href="#about" class="mob-link" data-page="about">ABOUT</a>
+  <a href="#contact" class="mob-link" data-page="contact">CONTACT</a>
+</div>
+
+<!-- ===== HOME PAGE ===== -->
+<section class="page active" id="home">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="speed-lines"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">EST. 2010 · RASIPURAM</div>
+    <h1 class="hero-title">
+      <span class="title-gb">GB</span>
+      <span class="title-bikers">"BIKERS"</span>
+    </h1>
+    <p class="hero-sub">PREMIUM MOTORCYCLE PITSHOP</p>
+    <p class="hero-desc">Performance parts, expert service, and everything a rider needs — all under one roof. Built for bikers, by bikers.</p>
+    <div class="hero-ctas">
+      <button class="cta-primary" onclick="goTo('products')">SHOP NOW</button>
+      <button class="cta-secondary" onclick="goTo('services')">OUR SERVICES</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">2500+</span><span class="stat-label">Products</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">15K+</span><span class="stat-label">Customers</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">14+</span><span class="stat-label">Years</span></div>
+    </div>
+  </div>
+  <div class="hero-wheel">
+    <div class="wheel-ring r1"></div>
+    <div class="wheel-ring r2"></div>
+    <div class="wheel-ring r3"></div>
+    <div class="wheel-hub"></div>
+    <div class="wheel-spoke s1"></div>
+    <div class="wheel-spoke s2"></div>
+    <div class="wheel-spoke s3"></div>
+    <div class="wheel-spoke s4"></div>
+    <div class="wheel-spoke s5"></div>
+    <div class="wheel-spoke s6"></div>
+  </div><br><br>
+  <div class="hero-scroll-hint">SCROLL DOWN ↓</div>
+
+  <!-- Featured Section -->
+  <div class="featured-strip">
+    <div class="strip-label">FEATURED BRANDS</div>
+    <div class="brands-ticker">
+      <div class="brand-item">YAMAHA</div>
+      <div class="brand-item">HONDA</div>
+      <div class="brand-item">KTM</div>
+      <div class="brand-item">ROYAL ENFIELD</div>
+      <div class="brand-item">BAJAJ</div>
+      <div class="brand-item">SUZUKI</div>
+      <div class="brand-item">KAWASAKI</div>
+      <div class="brand-item">TVS</div>
+      <div class="brand-item">YAMAHA</div>
+      <div class="brand-item">HONDA</div>
+      <div class="brand-item">KTM</div>
+      <div class="brand-item">ROYAL ENFIELD</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS PAGE ===== -->
+<section class="page" id="products">
+  <div class="page-header">
+    <div class="page-header-bg"></div>
+    <div class="page-header-content">
+      <span class="page-tag">CATALOGUE</span>
+      <h2 class="page-title">OUR PRODUCTS</h2>
+      <p class="page-desc">Genuine parts. Aftermarket upgrades. Riding gear. Everything your machine deserves.</p>
+    </div>
+  </div>
+
+  <div class="products-container">
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">ALL</button>
+      <button class="filter-btn" data-filter="parts">PARTS</button>
+      <button class="filter-btn" data-filter="gear">GEAR</button>
+      <button class="filter-btn" data-filter="tyres">TYRES</button>
+      <button class="filter-btn" data-filter="oils">OILS</button>
+      <button class="filter-btn" data-filter="accessories">ACCESSORIES</button>
+      <div class="search-box">
+        <input type="text" placeholder="Search products..." id="productSearch"/>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" id="productsGrid">
+      <!-- Dynamically populated -->
+    </div>
+  </div>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>YOUR CART</h3>
+      <button onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">TOTAL: <span id="cartTotal">₹0</span></div>
+      <button class="checkout-btn" onclick="openCheckoutPayment()">CHECKOUT</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+  <!-- Payment Modal (DUMMY / DEMO — no real transactions) -->
+  <div class="booking-modal hidden" id="paymentModal">
+    <div class="modal-box payment-box">
+      <button class="modal-close" onclick="closePayment()">✕</button>
+
+      <div id="paySelectStep">
+        <span class="pay-eyebrow">SECURE CHECKOUT — DEMO</span>
+        <h3>COMPLETE PAYMENT</h3>
+
+        <div class="pay-summary" id="paySummary"></div>
+
+        <div class="pay-methods" id="payMethods">
+          <label class="pay-method-card active" data-method="upi">
+            <input type="radio" name="payMethod" value="upi" checked>
+            <span class="pay-method-icon">📱</span>
+            <span>UPI</span>
+          </label>
+          <label class="pay-method-card" data-method="card">
+            <input type="radio" name="payMethod" value="card">
+            <span class="pay-method-icon">💳</span>
+            <span>CARD</span>
+          </label>
+          <label class="pay-method-card" data-method="cod">
+            <input type="radio" name="payMethod" value="cod">
+            <span class="pay-method-icon">💵</span>
+            <span>COD</span>
+          </label>
+        </div>
+
+        <div class="pay-fields" id="payFieldsUpi">
+          <input type="text" placeholder="yourname@upi" id="upiId"/>
+        </div>
+        <div class="pay-fields hidden" id="payFieldsCard">
+          <input type="text" placeholder="Card Number (dummy)" id="cardNumber" maxlength="19"/>
+          <div class="pay-fields-row">
+            <input type="text" placeholder="MM/YY" id="cardExpiry" maxlength="5"/>
+            <input type="text" placeholder="CVV" id="cardCvv" maxlength="3"/>
+          </div>
+        </div>
+        <div class="pay-fields hidden" id="payFieldsCod">
+          <p class="pay-cod-note">Pay in cash when your order is delivered.</p>
+        </div>
+
+        <button class="submit-booking pay-confirm-btn" id="payConfirmBtn" onclick="processPayment()">PAY</button>
+        <p class="pay-disclaimer">Demo payment only — no real money is charged, and no card or UPI details are stored or transmitted.</p>
+      </div>
+
+      <div id="payProcessingStep" class="hidden pay-processing">
+        <div class="pay-spinner"></div>
+        <p>Processing your payment…</p>
+      </div>
+
+      <div id="paySuccessStep" class="hidden pay-success">
+        <div class="pay-success-icon">✔</div>
+        <h3>PAYMENT SUCCESSFUL</h3>
+        <div class="pay-summary" id="paySuccessDetails"></div>
+        <button class="submit-booking" onclick="closePayment()">CONTINUE SHOPPING</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-overlay hidden" id="paymentOverlay" onclick="closePayment()"></div>
+</section>
+
+<!-- ===== SERVICES PAGE ===== -->
+<section class="page" id="services">
+  <div class="page-header services-header">
+    <div class="page-header-bg services-bg"></div>
+    <div class="page-header-content">
+      <span class="page-tag">WORKSHOP</span>
+      <h2 class="page-title">OUR SERVICES</h2>
+      <p class="page-desc">Professional motorcycle servicing with state-of-the-art tools and expert mechanics.</p>
+    </div>
+  </div>
+
+  <div class="services-container">
+    <div class="services-grid">
+      <div class="service-card" data-delay="0">
+        <div class="service-icon">🔧</div>
+        <div class="service-num">01</div>
+        <h3>GENERAL SERVICE</h3>
+        <p>Complete checkup including oil change, filter replacement, chain lubrication, and brake inspection.</p>
+        <div class="service-price">Starting ₹599</div>
+        <button class="service-book-btn" onclick="bookService('General Service')">BOOK NOW</button>
+      </div>
+      <div class="service-card" data-delay="1">
+        <div class="service-icon">⚙️</div>
+        <div class="service-num">02</div>
+        <h3>ENGINE TUNING</h3>
+        <p>Performance tuning, carburetor/FI calibration, valve clearance adjustment, and compression check.</p>
+        <div class="service-price">Starting ₹1,499</div>
+        <button class="service-book-btn" onclick="bookService('Engine Tuning')">BOOK NOW</button>
+      </div>
+      <div class="service-card" data-delay="2">
+        <div class="service-icon">🏎️</div>
+        <div class="service-num">03</div>
+        <h3>PERFORMANCE UPGRADE</h3>
+        <p>Exhaust fitment, air filter upgrades, ECU remapping, and suspension setup for peak performance.</p>
+        <div class="service-price">Starting ₹3,999</div>
+        <button class="service-book-btn" onclick="bookService('Performance Upgrade')">BOOK NOW</button>
+      </div>
+      <div class="service-card" data-delay="3">
+        <div class="service-icon">🛞</div>
+        <div class="service-num">04</div>
+        <h3>TYRE CHANGE</h3>
+        <p>Tyre removal, fitting, wheel balancing, and nitrogen inflation with alignment check.</p>
+        <div class="service-price">Starting ₹299</div>
+        <button class="service-book-btn" onclick="bookService('Tyre Change')">BOOK NOW</button>
+      </div>
+      <div class="service-card" data-delay="4">
+        <div class="service-icon">🔋</div>
+        <div class="service-num">05</div>
+        <h3>ELECTRICAL & WIRING</h3>
+        <p>Battery replacement, lighting upgrades, indicator fixes, horn repair, and full electrical diagnostics.</p>
+        <div class="service-price">Starting ₹799</div>
+        <button class="service-book-btn" onclick="bookService('Electrical & Wiring')">BOOK NOW</button>
+      </div>
+      <div class="service-card" data-delay="5">
+        <div class="service-icon">🎨</div>
+        <div class="service-num">06</div>
+        <h3>CUSTOM WRAPS & PAINT</h3>
+        <p>Full tank wraps, decals, matte/gloss paint jobs, and custom airbrush artwork for your ride.</p>
+        <div class="service-price">Starting ₹2,499</div>
+        <button class="service-book-btn" onclick="bookService('Custom Wraps & Paint')">BOOK NOW</button>
+      </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="booking-modal hidden" id="bookingModal">
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeBooking()">✕</button>
+        <h3 id="modalTitle">BOOK SERVICE</h3>
+        <div class="modal-form">
+          <input type="text" placeholder="Your Name" id="bookName"/>
+          <input type="tel" placeholder="Phone Number" id="bookPhone"/>
+          <input type="text" placeholder="Bike Model" id="bookBike"/>
+          <input type="date" id="bookDate"/>
+          <textarea placeholder="Additional Notes..." id="bookNotes"></textarea>
+          <button class="submit-booking" onclick="submitBooking()">CONFIRM BOOKING</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-overlay hidden" id="modalOverlay" onclick="closeBooking()"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT PAGE ===== -->
+<section class="page" id="about">
+  <div class="about-hero">
+    <div class="about-bg-pattern"></div>
+    <div class="about-hero-content">
+      <span class="page-tag">OUR STORY</span>
+      <h2 class="page-title">ABOUT US</h2>
+    </div>
+  </div>
+
+  <div class="about-container">
+    <div class="about-intro">
+      <div class="about-intro-text">
+        <div class="big-quote">"</div>
+        <p>GB "Bikers" was born in 2010 from a single garage in Rasipuram — one passionate mechanic, two lifts, and an obsession with motorcycles. Today, we're Tamil Nadu's most trusted pitshop with over 15,000 riders who call us home.</p>
+      </div>
+      <div class="about-intro-image">
+        <div class="about-image-block">
+          <div class="img-placeholder garage-img">
+            <span><img src="https://w0.peakpx.com/wallpaper/71/782/HD-wallpaper-yamaha-yzf-r1m-2018-new-sports-motorcycle-garage-japanese-motorcycles-yamaha.jpg" alt="Our Garage"></span>
+            <p>OUR GARAGE</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-values">
+      <div class="value-item">
+        <div class="value-icon">🔩</div>
+        <h4>PRECISION</h4>
+        <p>Every bolt torqued to spec. Every diagnosis done right the first time.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">🏆</div>
+        <h4>QUALITY</h4>
+        <p>We stock only genuine and certified aftermarket parts — no compromises.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">🤝</div>
+        <h4>TRUST</h4>
+        <p>Transparent pricing, honest assessments, and no unnecessary upsells.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">⚡</div>
+        <h4>SPEED</h4>
+        <p>Quick turnaround without cutting corners — because your time matters.</p>
+      </div>
+    </div>
+
+    <div class="team-section">
+      <h3 class="section-heading">MEET THE TEAM</h3>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar">GB</div>
+          <h4>Gowtham Bharathi</h4>
+          <span>Founder & Head Mechanic</span>
+          <p>20+ years riding, 14 years wrenching. The GB behind the name.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">GT</div>
+          <h4>G Thangarasu</h4>
+          <span>Performance Specialist</span>
+          <p>Raced in the MRF MMSC series. Knows every trick to squeeze power.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">MS</div>
+          <h4>M Suriya</h4>
+          <span>Electrical Expert</span>
+          <p>Diploma in Auto Electricals. Your bike's wiring has no secrets from him.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">GP</div>
+          <h4>G Priya</h4>
+          <span>Sales & Customer Relations</span>
+          <p>The friendly face at the counter. She'll find the right part, always.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="milestones">
+      <h3 class="section-heading">OUR JOURNEY</h3>
+      <div class="timeline">
+        <div class="tl-item left"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">2010</span><p>GB Bikers opens in a 400 sq ft garage in Rasipuram, Namakkal.</p></div></div>
+        <div class="tl-item right"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">2013</span><p>Expanded to 2000 sq ft. First authorized KTM spare parts dealer in the area.</p></div></div>
+        <div class="tl-item left"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">2016</span><p>Launched online product catalogue. 500+ products listed.</p></div></div>
+        <div class="tl-item right"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">2019</span><p>Reached 10,000 customer milestone. Opened second service bay.</p></div></div>
+        <div class="tl-item left"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">2022</span><p>Full ecommerce launch with home delivery across Tamil Nadu.</p></div></div>
+        <div class="tl-item right"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">2024</span><p>15,000+ customers. Best Pitshop Award — Chennai Bikers Club.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT PAGE ===== -->
+<section class="page" id="contact">
+  <div class="page-header contact-header">
+    <div class="page-header-bg contact-bg"></div>
+    <div class="page-header-content">
+      <span class="page-tag">GET IN TOUCH</span>
+      <h2 class="page-title">CONTACT US</h2>
+      <p class="page-desc">We're here to help. Reach out and we'll get back to you faster than a race bike off the line.</p>
+    </div>
+  </div>
+
+  <div class="contact-container">
+    <div class="contact-info">
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <h4>LOCATION</h4>
+        <p>167/1, Kakkaveri, Rasipuram<br/>Namakkal – 637408<br/>Tamil Nadu, India</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">📞</div>
+        <h4>PHONE</h4>
+        <p>+91 98765 43210<br/>+91 44 2345 6789</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">✉️</div>
+        <h4>EMAIL</h4>
+        <p>gb@bikers.in<br/>service@gbbikers.in</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">🕐</div>
+        <h4>WORKING HOURS</h4>
+        <p>Mon – Sat: 9:00 AM – 7:00 PM<br/>Sunday: 10:00 AM – 4:00 PM</p>
+      </div>
+      <div class="social-links">
+        <a class="social-btn" href="#">INSTAGRAM</a>
+        <a class="social-btn" href="#">FACEBOOK</a>
+        <a class="social-btn" href="#">YOUTUBE</a>
+        <a class="social-btn" href="#">WHATSAPP</a>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+      <form class="contact-form" id="contactForm" onsubmit="submitContact(event)">
+        <h3>SEND A MESSAGE</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>YOUR NAME *</label>
+            <input type="text" required placeholder="Enter your name" id="cName"/>
+          </div>
+          <div class="form-group">
+            <label>PHONE *</label>
+            <input type="tel" required placeholder="+91 XXXXX XXXXX" id="cPhone"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>EMAIL</label>
+          <input type="email" placeholder="you@email.com" id="cEmail"/>
+        </div>
+        <div class="form-group">
+          <label>SUBJECT *</label>
+          <select required id="cSubject">
+            <option value="">-- Select Subject --</option>
+            <option>Product Enquiry</option>
+            <option>Service Booking</option>
+            <option>Bulk Order</option>
+            <option>Feedback</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>MESSAGE *</label>
+          <textarea required placeholder="Write your message here..." id="cMessage" rows="5"></textarea>
+        </div>
+        <button type="submit" class="cta-primary full-btn">SEND MESSAGE</button>
+        <div class="form-success hidden" id="formSuccess">
+          ✅ Message sent! We'll reply within 24 hours.
+        </div>
+      </form>
+
+      <!-- Map Placeholder -->
+      <div class="map-placeholder">
+        <div class="map-inner">
+          <span class="map-pin">📍</span>
+          <p>GB "Bikers" Pitshop<br/>Rasipuram, Namakkal</p>
+          <a href="https://maps.google.com" target="_blank" class="map-link">Open in Google Maps →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOGIN MODAL ===== -->
+<div class="login-modal hidden" id="loginModal">
+  <div class="login-box">
+    <button class="modal-close" onclick="closeLogin()">✕</button>
+    <div class="login-logo">GB</div>
+    <h3 id="loginTitle">RIDER LOGIN</h3>
+    <div class="login-form" id="loginFormDiv">
+      <input type="text" placeholder="Username / Email" id="loginUser"/>
+      <input type="password" placeholder="Password" id="loginPass"/>
+      <button class="cta-primary full-btn" onclick="doLogin()">LOGIN</button>
+      <p class="login-switch">New rider? <a href="#" onclick="switchToRegister()">Create account</a></p>
+    </div>
+    <div class="register-form hidden" id="registerFormDiv">
+      <input type="text" placeholder="Full Name" id="regName"/>
+      <input type="email" placeholder="Email" id="regEmail"/>
+      <input type="tel" placeholder="Phone" id="regPhone"/>
+      <input type="password" placeholder="Password" id="regPass"/>
+      <button class="cta-primary full-btn" onclick="doRegister()">CREATE ACCOUNT</button>
+      <p class="login-switch">Already a rider? <a href="#" onclick="switchToLogin()">Login here</a></p>
+    </div>
+    <div class="login-error hidden" id="loginError">Invalid credentials. Try again.</div>
+  </div>
+</div>
+<div class="modal-overlay hidden" id="loginOverlay" onclick="closeLogin()"></div>
+
+<!-- ===== LOGOUT PAGE OVERLAY ===== -->
+<div class="logout-overlay hidden" id="logoutOverlay">
+  <div class="logout-box">
+    <div class="logout-icon">🏍️</div>
+    <h2>SEE YOU ON THE ROAD!</h2>
+    <p>You've been logged out of GB "Bikers" Pitshop.</p>
+    <div class="logout-user" id="logoutUserName"></div>
+    <button class="cta-primary" onclick="closeLogout()">BACK TO HOME</button>
+    <button class="cta-secondary" onclick="closeLogin(); document.getElementById('loginBtn').click()">LOGIN AGAIN</button>
+  </div>
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
